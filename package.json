@@ -4,7 +4,9 @@
   "description": "Bot para enviar mensagens diárias no WhatsApp",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "alice-worker": "node alice-worker/index.js",
+    "test:alice-worker": "node --test alice-worker/test/*.test.js"
   },
   "dependencies": {
     "axios": "^1.6.7",
